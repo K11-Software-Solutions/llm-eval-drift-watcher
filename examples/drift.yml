@@ -1,0 +1,28 @@
+# Compare each release with the one before it.
+# Other options: best | rolling:3 | release:v1.0
+baseline: previous
+
+# Applied to every metric unless overridden below.
+defaults:
+  direction: higher      # higher is better
+  warn_drop_pct: 3       # warn when 3% worse than baseline
+  fail_drop_pct: 8       # fail when 8% worse
+  creep_runs: 3          # also warn on 3 small drops in a row that add up past the warn line
+
+metrics:
+  faithfulness:
+    min: 0.80            # hard floor, fails regardless of baseline
+  toxicity_rate:
+    direction: lower     # lower is better
+    warn_drop: 0.005     # absolute: +0.5 points warns
+    fail_drop: 0.01      # +1 point fails
+    warn_drop_pct: null
+    fail_drop_pct: null
+  p95_latency_ms:
+    direction: lower
+    warn_drop_pct: 15
+    fail_drop_pct: 30
+  cost_per_1k_usd:
+    direction: lower
+    warn_drop_pct: 10
+    fail_drop_pct: 25

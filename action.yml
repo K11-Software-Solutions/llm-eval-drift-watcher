@@ -1,0 +1,66 @@
+name: LLM Eval Drift Watcher
+
+description: Track LLM eval quality across releases, flag drift past your thresholds, and publish a trend report.
+
+author: K11 Software Solutions
+
+branding:
+  icon: trending-down
+  color: orange
+
+inputs:
+  history:
+    description: Path to the JSONL eval history file.
+    required: false
+    default: eval-history.jsonl
+  metrics-file:
+    description: Optional JSON file of this run's eval metrics. When set, it is recorded in the history before checking.
+    required: false
+    default: ""
+  release:
+    description: Release name for the recorded run. Defaults to the short commit SHA.
+    required: false
+    default: ""
+  config:
+    description: Optional drift.yml with thresholds per metric.
+    required: false
+    default: ""
+  report-dir:
+    description: Where to write the HTML, Markdown, JSON and SVG card.
+    required: false
+    default: drift-report
+  fail-on:
+    description: Fail the step on this status or worse (fail, warn, never).
+    required: false
+    default: fail
+
+outputs:
+  status:
+    description: Overall drift status (ok, warn, fail).
+    value: ${{ steps.drift.outputs.status }}
+  headline:
+    description: One-line summary, ready to post.
+    value: ${{ steps.drift.outputs.headline }}
+  report-dir:
+    description: Directory with the generated reports.
+    value: ${{ steps.drift.outputs.report-dir }}
+
+runs:
+  using: composite
+  steps:
+    - name: Install dependencies
+      shell: bash
+      run: python -m pip install -q -r "${{ github.action_path }}/requirements.txt"
+
+    - name: Check eval drift
+      id: drift
+      shell: bash
+      env:
+        PYTHONPATH: ${{ github.action_path }}
+        INPUT_HISTORY: ${{ inputs.history }}
+        INPUT_METRICS_FILE: ${{ inputs.metrics-file }}
+        INPUT_RELEASE: ${{ inputs.release }}
+        INPUT_CONFIG: ${{ inputs.config }}
+        INPUT_REPORT_DIR: ${{ inputs.report-dir }}
+        INPUT_FAIL_ON: ${{ inputs.fail-on }}
+      run: python -m eval_drift.action_entry

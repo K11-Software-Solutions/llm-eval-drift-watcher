@@ -1,0 +1,5 @@
+{"release": "v1.0", "timestamp": "2026-09-01T10:00:00+00:00", "metrics": {"answer_relevance": 0.86, "cost_per_1k_usd": 1.9, "faithfulness": 0.91, "p95_latency_ms": 2100, "toxicity_rate": 0.012}}
+{"release": "v1.1", "timestamp": "2026-09-22T10:00:00+00:00", "metrics": {"answer_relevance": 0.87, "cost_per_1k_usd": 1.8, "faithfulness": 0.92, "p95_latency_ms": 2050, "toxicity_rate": 0.011}}
+{"release": "v1.2", "timestamp": "2026-10-13T10:00:00+00:00", "metrics": {"answer_relevance": 0.86, "cost_per_1k_usd": 1.7, "faithfulness": 0.92, "p95_latency_ms": 1980, "toxicity_rate": 0.010}}
+{"release": "v1.3", "timestamp": "2026-11-03T10:00:00+00:00", "metrics": {"answer_relevance": 0.85, "cost_per_1k_usd": 1.6, "faithfulness": 0.91, "p95_latency_ms": 1900, "toxicity_rate": 0.010}}
+{"release": "v1.4", "timestamp": "2026-11-24T10:00:00+00:00", "metrics": {"answer_relevance": 0.83, "cost_per_1k_usd": 1.1, "faithfulness": 0.83, "p95_latency_ms": 1350, "toxicity_rate": 0.016}, "meta": {"model": "smaller-cheaper-model"}}
