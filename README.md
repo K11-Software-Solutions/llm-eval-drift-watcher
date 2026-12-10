@@ -140,6 +140,10 @@ track: [faithfulness, toxicity_rate]   # optional: only check these
 {"release": "v1.4", "timestamp": "2026-11-24T10:00:00+00:00", "metrics": {"faithfulness": 0.83}, "meta": {"model": "..."}}
 ```
 
+## Documentation
+
+The full [user manual](artifacts/doc/USER_MANUAL.md) covers every command, setting and rule, with recipes and troubleshooting.
+
 ## Development
 
 ```bash
