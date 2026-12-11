@@ -2,9 +2,9 @@
 
 K11 Software Solutions tool that turns "is the model getting worse?" into release data you can gate on.
 
-[![Release](https://img.shields.io/github/v/release/kavitaj11/llm-eval-drift-watcher)](https://github.com/kavitaj11/llm-eval-drift-watcher/releases)
-[![CI](https://github.com/kavitaj11/llm-eval-drift-watcher/actions/workflows/ci.yml/badge.svg)](https://github.com/kavitaj11/llm-eval-drift-watcher/actions/workflows/ci.yml)
-[![License](https://img.shields.io/github/license/kavitaj11/llm-eval-drift-watcher)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/K11-Software-Solutions/llm-eval-drift-watcher)](https://github.com/K11-Software-Solutions/llm-eval-drift-watcher/releases)
+[![CI](https://github.com/K11-Software-Solutions/llm-eval-drift-watcher/actions/workflows/ci.yml/badge.svg)](https://github.com/K11-Software-Solutions/llm-eval-drift-watcher/actions/workflows/ci.yml)
+[![License](https://img.shields.io/github/license/K11-Software-Solutions/llm-eval-drift-watcher)](LICENSE)
 [![Python](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
 
 ## The problem
@@ -43,7 +43,7 @@ $ eval-drift check --history examples/eval-history.jsonl --config examples/drift
 ## Quickstart (2 minutes)
 
 ```bash
-pip install git+https://github.com/kavitaj11/llm-eval-drift-watcher
+pip install git+https://github.com/K11-Software-Solutions/llm-eval-drift-watcher
 eval-drift record --release v1.0 --metric faithfulness=0.91 --metric toxicity_rate=0.012
 eval-drift record --release v1.1 --metrics-file eval-results.json
 eval-drift check            # exit code 1 when any metric fails
@@ -77,7 +77,7 @@ jobs:
         run: python run_evals.py --out eval-results.json   # your existing eval step
 
       - id: drift
-        uses: kavitaj11/llm-eval-drift-watcher@v0
+        uses: K11-Software-Solutions/llm-eval-drift-watcher@v0
         with:
           metrics-file: eval-results.json
           history: .evals/eval-history.jsonl
@@ -155,16 +155,16 @@ make demo     # writes drift-report/ from the example history
 
 ## Related K11 tools
 
-- [PR Risk Radar](https://github.com/kavitaj11/pr-risk-radar-ai): risk scoring for AI pull requests
-- [MCP Trust Scanner](https://github.com/kavitaj11/mcp-trust-scanner): security scoring for MCP server configs
-- [Prompt Regression Studio](https://github.com/kavitaj11/prompt-regression-studio): replay prompt suites across models
-- [RAI Policy-as-Code](https://github.com/kavitaj11/rai-policy-as-code): Responsible AI merge gates
+- [PR Risk Radar](https://github.com/K11-Software-Solutions/pr-risk-radar-ai): risk scoring for AI pull requests
+- [MCP Trust Scanner](https://github.com/K11-Software-Solutions/mcp-trust-scanner): security scoring for MCP server configs
+- [Prompt Regression Studio](https://github.com/K11-Software-Solutions/prompt-regression-studio): replay prompt suites across models
+- [RAI Policy-as-Code](https://github.com/K11-Software-Solutions/rai-policy-as-code): Responsible AI merge gates
 
-See all five working together on one AI app in the [AI Assurance Demo](https://github.com/kavitaj11/ai-assurance-demo).
+See all five working together on one AI app in the [AI Assurance Demo](https://github.com/K11-Software-Solutions/ai-assurance-demo).
 
 ## Support
 
-- Questions and bugs: [GitHub issues](https://github.com/kavitaj11/llm-eval-drift-watcher/issues) · see [SUPPORT.md](SUPPORT.md)
+- Questions and bugs: [GitHub issues](https://github.com/K11-Software-Solutions/llm-eval-drift-watcher/issues) · see [SUPPORT.md](SUPPORT.md)
 - Security reports: [SECURITY.md](SECURITY.md)
 - Commercial support and onboarding: K11 Software Solutions, [k11softwaresolutions.com](https://k11softwaresolutions.com)
 

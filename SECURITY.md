@@ -14,7 +14,7 @@ LLM Eval Drift Watcher is a K11 Software Solutions product. We take security rep
 Please **do not open a public issue** for security problems.
 
 Report privately through GitHub: **Security → Report a vulnerability** on
-[llm-eval-drift-watcher](https://github.com/kavitaj11/llm-eval-drift-watcher/security/advisories/new), or email **k11softwaresolutions@gmail.com** with "SECURITY: LLM Eval Drift Watcher" in the subject.
+[llm-eval-drift-watcher](https://github.com/K11-Software-Solutions/llm-eval-drift-watcher/security/advisories/new), or email **k11softwaresolutions@gmail.com** with "SECURITY: LLM Eval Drift Watcher" in the subject.
 
 Include the version or tag, what you found, how to reproduce it, and the impact you expect.
 

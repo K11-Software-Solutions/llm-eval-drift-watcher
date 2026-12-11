@@ -134,6 +134,6 @@ def to_card_svg(report: DriftReport, title: str = "LLM Eval Drift Watcher") -> s
 <text x="80" y="170" font-size="48" font-weight="700" fill="#1f2328">{escape(report.headline[:52])}</text>
 <text x="80" y="230" font-size="26" fill="#57606a">Status {report.status.upper()} · baseline {escape(report.baseline_label)} · {len(report.releases)} releases</text>
 {''.join(rows)}
-<text x="80" y="600" font-size="22" fill="#8c959f">github.com/kavitaj11/llm-eval-drift-watcher</text>
+<text x="80" y="600" font-size="22" fill="#8c959f">github.com/K11-Software-Solutions/llm-eval-drift-watcher</text>
 </g></svg>
 """

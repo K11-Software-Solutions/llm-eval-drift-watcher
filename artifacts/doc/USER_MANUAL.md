@@ -38,14 +38,14 @@ hand Drift Watcher the resulting numbers.
 Requires Python 3.10 or newer.
 
 ```bash
-pip install git+https://github.com/kavitaj11/llm-eval-drift-watcher
+pip install git+https://github.com/K11-Software-Solutions/llm-eval-drift-watcher
 eval-drift --version
 ```
 
 From a clone:
 
 ```bash
-git clone https://github.com/kavitaj11/llm-eval-drift-watcher
+git clone https://github.com/K11-Software-Solutions/llm-eval-drift-watcher
 cd llm-eval-drift-watcher
 pip install -r requirements.txt
 python -m eval_drift --version
@@ -311,7 +311,7 @@ Lines starting with `#` and blank lines are ignored. You may edit the file by ha
 ## 9. GitHub Action
 
 ```yaml
-- uses: kavitaj11/llm-eval-drift-watcher@v0
+- uses: K11-Software-Solutions/llm-eval-drift-watcher@v0
   with:
     metrics-file: eval-results.json
     history: .evals/eval-history.jsonl
@@ -356,7 +356,7 @@ On pull requests, use the history from `main` without saving it, so unmerged bra
 **Gate a pull request against main, without recording it:**
 
 ```yaml
-- uses: kavitaj11/llm-eval-drift-watcher@v0
+- uses: K11-Software-Solutions/llm-eval-drift-watcher@v0
   with:
     metrics-file: eval-results.json
     release: pr-${{ github.event.number }}
